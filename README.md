@@ -2,9 +2,9 @@
   <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=60&center=true&vCenter=true&width=2000&height=70&duration=8000&lines=Developer" />
 </h1>
 
-<h3 align="center">
+<!-- <h3 align="center">
   <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExaW83ZjU5Z2dhMjZ6aW14M2w2cW43aDFpdW4zM3k5YjNqaWhkZXJobCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/93UOscPyDH8cdRfSaT/giphy.gif" width="500">
-</h3>
+</h3> -->
 
 ---
 
